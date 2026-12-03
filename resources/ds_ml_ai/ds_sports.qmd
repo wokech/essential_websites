@@ -73,6 +73,7 @@ This page provides a comprehensive collection of resources on sports data scienc
 10) [Spotrac](https://www.spotrac.com/)
 11) [THE GREAT ANALYTICS RANKINGS](http://www.espn.com/espn/feature/story/_/id/12331388/the-great-analytics-rankings)
 12) [Sport Informatics and Analytics](https://wikieducator.org/Sport_Informatics_and_Analytics/Pattern_Recognition/Using_R#cite_note-45)
+13) [Korean League Standings: open data and free JSON API for KBO, K League, KBL, WKBL and V-League](https://thesportswave.net/developers)
 
 ### Soccer
 
